@@ -2,6 +2,9 @@
 name = "file_crypto_cli"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.85"
+description = "A streaming XOR-cipher CLI for encrypting and decrypting files. Built as a demonstration of Rust I/O, error handling, and CLI design (educational — not cryptographically secure)."
+license = "MIT"
 
 [dependencies]
 # 'clap' is used for parsing command-line arguments safely and elegantly.

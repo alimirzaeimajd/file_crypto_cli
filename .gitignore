@@ -1,3 +1,3 @@
 /target
-
-context.txt
+**/*.rs.bk
+*.filecrypt-tmp
